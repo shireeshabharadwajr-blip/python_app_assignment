@@ -19,7 +19,8 @@ def manage_student_marks():
         try:
             name = input("Enter student name: ")
             assert name.strip() != "", "Student name cannot be empty!"
-
+            if not name.replace(" ", "").isalpha():
+                raise ValueError("Student name should contain only letters!")
             marks = float(input("Enter marks (0-100): "))
 
             if not (0 <= marks <= 100):
