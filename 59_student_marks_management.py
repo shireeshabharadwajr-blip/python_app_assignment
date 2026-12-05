@@ -41,6 +41,4 @@ def manage_student_marks():
             if choice.lower() != 'y':
                 break
 
-
-if __name__ == "__main__":
-    manage_student_marks()
+manage_student_marks()
